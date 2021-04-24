@@ -1,9 +1,3 @@
-Unofficial Clubhouse app for Android. Inspired by [this](https://github.com/stypr/clubhouse-py).
-
-This project is based on [Grishka Houseclub](https://github.com/grishka/Houseclub)
-
-
-
 ### [Privacy Policy](https://github.com/mrnadimi/GoldClubHouse/wiki/Privacy-Policy)
 
 We do not send your information to any server and all required information and transactions are sent only to Clubhouse servers
@@ -19,3 +13,4 @@ The permissions you receive are as follows:
 
 You can get more information from the [official Club House website](https://www.joinclubhouse.com/) or this website [privacy link](https://www.notion.so/Privacy-Policy-cd4b415950204a46819478b31f6ce14f)
 We assure you that we will not send your information to any server other than the main Clubhouse servers.
+
